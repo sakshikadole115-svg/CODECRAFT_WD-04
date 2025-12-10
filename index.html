@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+      color: #fff;
+    }
+
+    header {
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    header img {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid white;
+    }
+
+    header h1 {
+      margin-top: 15px;
+      font-size: 30px;
+    }
+
+    header p {
+      margin-top: 10px;
+      font-size: 16px;
+      max-width: 500px;
+      margin-left: auto;
+      margin-right: auto;
+      color: #ccc;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      background: rgba(255,255,255,0.1);
+      padding: 10px;
+      position: sticky;
+      top: 0;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-size: 16px;
+    }
+
+    nav a:hover {
+      color: #ffcc00;
+    }
+
+    section {
+      padding: 40px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    h2 {
+      margin-bottom: 15px;
+      border-bottom: 2px solid #ffcc00;
+      display: inline-block;
+      padding-bottom: 5px;
+    }
+
+    .skills span {
+      display: inline-block;
+      background: #ffcc00;
+      color: black;
+      padding: 5px 10px;
+      margin: 5px;
+      border-radius: 5px;
+      font-size: 14px;
+    }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .project-card {
+      background: rgba(255,255,255,0.1);
+      padding: 15px;
+      border-radius: 10px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: rgba(0,0,0,0.5);
+      margin-top: 20px;
+    }
+
+    @media(max-width: 600px){
+      header h1 {
+        font-size: 22px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Sakshi Sanjay Kadole</h1>
+  <h3>Web Developer</h3>
+  <p>I create responsive and interactive websites using HTML, CSS, and JavaScript.</p>
+</header>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#skills">Skills</a>
+  <a href="#projects">Projects</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p>
+    I am a passionate web developer with experience in building modern, responsive web applications.
+    I have completed my education in B.Sc Computer Application and worked on different web projects related to frontend
+    and backend development. I enjoy learning new technologies and solving real-world problems using code.
+  </p>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="skills">
+    <span>HTML</span>
+    <span>CSS</span>
+    <span>JavaScript</span>
+    <span>React</span>
+    <span>PowerBi</span>
+    <span>UI/UX</span>
+    <span>Node.js</span>
+    <span>MongoDB</span>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="projects">
+    <div class="project-card">
+      <h3>Interview Preparation Portal</h3>
+      <p>A website for students to practice aptitude and technical questions.</p>
+    </div>
+
+    <div class="project-card">
+      <h3>Tic Tac Toe Game</h3>
+      <p>Interactive game built using HTML, CSS and JavaScript.</p>
+    </div>
+
+    <div class="project-card">
+      <h3>Stopwatch App</h3>
+      <p>A stopwatch web application with lap timing feature.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact Me</h2>
+  <p>Email: sakshikadole@gmail.com</p>
+  <p>Phone: +91 915694xxxx</p>
+  <p>LinkedIn: https://www.linkedin.com/in/sakshi-kadole-41b83b348</p>
+</section>
+
+<footer>
+  <p>© 2025 Sakshi Kadole | Portfolio Website</p>
+</footer>
+
+</body>
+</html>
